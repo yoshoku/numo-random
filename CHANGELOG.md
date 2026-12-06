@@ -1,3 +1,7 @@
+## [[0.9.0](https://github.com/yoshoku/numo-random/compare/v0.8.0...v0.9.0)] - 2026-12-06
+
+- relax numo-narray-alt upper bound to < 0.13.0.
+
 ## [[0.8.0](https://github.com/yoshoku/numo-random/compare/v0.7.0...v0.8.0)] - 2026-07-05
 
 - relax numo-narray-alt upper bound to < 0.12.0.
